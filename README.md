@@ -1,4 +1,7 @@
-﻿# V.I.S.A.G.E. - Voice-Interactive Synthetic Automaton with Generative Expression
+﻿<div align="center">
+  <img src="assets/banner.svg" alt="Project Banner" width="100%">
+</div>
+# V.I.S.A.G.E. - Voice-Interactive Synthetic Automaton with Generative Expression
 
 ![Project Banner](images/page_1_img_3.png)
 
@@ -120,4 +123,5 @@ MIT License
 
 ## Contact
 TODO: Add contact information.
+
 
